@@ -46,7 +46,7 @@ Kalibrasi memakai papan chessboard ukuran 9 × 6 inner corners (10 × 7 kotak) d
 | Baseline (`\|T\|`) | 11,01 cm |
 | Focal Length Rectified (`P1[0,0]`) | 586,0 px |
 
--
+![Bukti Kalibrasi dan Cek Rectify Chessboard](calib_rectify_check.png)
 
 ### 2. Pengecekan Stereo Rectification
 
@@ -59,7 +59,7 @@ Rectification pada frame video dilakukan menggunakan `cv2.stereoRectify`, `cv2.i
 
 Terlihat di gambar perbandingan bahwa fitur yang sama pada orang, kotak teh, dan background sudah sejajar mengikuti garis hijau horizontal di kedua sisi.
 
--
+![Perbandingan Sebelum dan Sesudah Rectification](rectify_compare.jpeg)
 
 ### 3. Disparity dan Pengukuran Video
 
@@ -70,7 +70,7 @@ Disparity dihitung memakai `cv2.StereoSGBM` (`numDisparities=128`, `blockSize=5`
 
 Pengukuran dijalankan pada 181 frame (frame 160 sampai 340, saat posisi berdiri sudah diam) lalu diambil nilai mediannya supaya hasil tidak goyang karena noise per frame.
 
--
+![Hasil Pengukuran dan Peta Disparity](hasil_pengukuran_frame.jpeg)
 
 
 
