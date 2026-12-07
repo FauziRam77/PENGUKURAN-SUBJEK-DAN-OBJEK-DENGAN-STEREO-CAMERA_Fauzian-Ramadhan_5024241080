@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/001dd765-6cb4-4094-97b6-e887d86eb296
+
 # PENGUKURAN-SUBJEK-DAN-OBJEK-DENGAN-STEREO-CAMERA_Fauzian-Ramadhan_5024241080
 **Mata Kuliah:** Pengolahan Citra dan Video (PCV)  
 **Nama:** Fauzian Ramadhan  
