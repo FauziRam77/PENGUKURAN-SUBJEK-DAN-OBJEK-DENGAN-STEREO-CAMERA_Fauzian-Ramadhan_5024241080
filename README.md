@@ -8,6 +8,7 @@ https://github.com/user-attachments/assets/001dd765-6cb4-4094-97b6-e887d86eb296
 **NRP:** 5024241080
 ---
 
+LINK VIDEO https://drive.google.com/drive/folders/1f5RRy1Z9UjINgf93qZpUg4PR8UiDAuUT?usp=sharing
 
 ## Isi Direktori
 
